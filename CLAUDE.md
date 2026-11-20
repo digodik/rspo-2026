@@ -24,6 +24,7 @@
 
 ## Структура
 - `2-potoky/` (практична 03), `3-protsesy/` (04), `praktyka/05-synhronizatsiya/` (05), `4-numba/` (06), далі `5-gpu/`, `6-vuzly/` тощо.
+- Практики модуля 2 (08+) беруть файли стенда з шаблона: remote `shablon` (https://github.com/duban-r/rspo-2026-template.git), `git fetch shablon && git checkout shablon/main -- praktyka/<тека>`. Стенд практики 08 працює на системному python3 (тільки stdlib); службу перезапускати перед кожним сценарієм, журнал у пам'яті.
 - Головна таблиця ВСІХ замірів — `zamiry.md` у корені. `praktyka/02-poslidovno/zamiry.md` тепер лише посилання на неї.
 
 ## Правила викладача
