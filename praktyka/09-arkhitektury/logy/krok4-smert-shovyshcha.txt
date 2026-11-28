@@ -1,0 +1,75 @@
+=== KROK4 zhyve shovyshche, 8x50, proh=1 (navantazhennya_status.py)
+
+клієнтів 8 · запитів 400 · порт 50000
+успішних 400 · помилок 0 · разом 0.48 с
+пропускна здатність:      829 запитів/с
+затримка: медіана 9.45 мс · 95-й відсоток 14.20 мс · максимум 18.70 мс
+обслужили: A: 200 · B: 200
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 400 · звернень до сховища 439
+  :50008 (B) — записів 400 · звернень до сховища 440
+  :50020 (?) — записів 400 · звернень до сховища 441
+--- ubyvaiemo shovyshche (kill)
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/k4b.sh: line 2: 43381 Terminated: 15          python3 $D/shovyshche.py --port 50020 > /tmp/shov.log 2>&1
+--- teper 8x5=40 zapytiv, status-aware klient
+
+клієнтів 8 · запитів 40 · порт 50000
+успішних 0 · помилок 40 · разом 0.05 с
+помилки: status_pomylka ×40
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів None
+  :50008 (B) — записів None
+--- teper 8x5=40 zapytiv, ORYGINALNYI klient (status ne perevirjaje)
+
+клієнтів 8 · запитів 40 · порт 50000
+успішних 40 · помилок 0 · разом 0.05 с
+пропускна здатність:      855 запитів/с
+затримка: медіана 8.81 мс · 95-й відсоток 13.10 мс · максимум 15.59 мс
+обслужили: A: 20 · B: 20
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів None
+  :50008 (B) — записів None
+--- syra vidpovid sluzhby A:
+{"status": "pomylka", "chomu": "сховище недоступне: [Errno 61] Connection refused", "vuzol": "A"}
+
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43395 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 --shovyshche $3 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43396 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 --shovyshche $3 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43397 Terminated: 15          python3 $D/balansuvalnyk.py --port 50000 --vuzly "$@" > /tmp/bal.log 2>&1
+ports free check done
+=== KROK4 zhyve shovyshche, 8x50, proh=2 (navantazhennya_status.py)
+
+клієнтів 8 · запитів 400 · порт 50000
+успішних 400 · помилок 0 · разом 0.48 с
+пропускна здатність:      827 запитів/с
+затримка: медіана 9.39 мс · 95-й відсоток 14.58 мс · максимум 21.06 мс
+обслужили: A: 200 · B: 200
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 400 · звернень до сховища 403
+  :50008 (B) — записів 400 · звернень до сховища 404
+  :50020 (?) — записів 400 · звернень до сховища 405
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43536 Terminated: 15          python3 $D/shovyshche.py --port 50020 > /tmp/shov.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43538 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 --shovyshche $3 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43539 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 --shovyshche $3 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43540 Terminated: 15          python3 $D/balansuvalnyk.py --port 50000 --vuzly "$@" > /tmp/bal.log 2>&1
+ports free check done
+=== KROK4 zhyve shovyshche, 8x50, proh=3 (navantazhennya_status.py)
+
+клієнтів 8 · запитів 400 · порт 50000
+успішних 400 · помилок 0 · разом 0.54 с
+пропускна здатність:      744 запитів/с
+затримка: медіана 9.58 мс · 95-й відсоток 18.26 мс · максимум 33.19 мс
+обслужили: A: 200 · B: 200
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 400 · звернень до сховища 463
+  :50008 (B) — записів 400 · звернень до сховища 464
+  :50020 (?) — записів 400 · звернень до сховища 465
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43551 Terminated: 15          python3 $D/shovyshche.py --port 50020 > /tmp/shov.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43553 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 --shovyshche $3 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43554 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 --shovyshche $3 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43555 Terminated: 15          python3 $D/balansuvalnyk.py --port 50000 --vuzly "$@" > /tmp/bal.log 2>&1
+ports free check done

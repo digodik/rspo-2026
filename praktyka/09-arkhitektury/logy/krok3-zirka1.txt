@@ -1,0 +1,82 @@
+=== KROK3 z perevirkoiu, 8x200, taimaut 3, kill B na 2 s, proh=1
+[kill B na 2 s]
+
+клієнтів 8 · запитів 1600 · порт 50000
+успішних 1600 · помилок 0 · разом 1.85 с
+пропускна здатність:      866 запитів/с
+затримка: медіана 8.65 мс · 95-й відсоток 16.32 мс · максимум 20.11 мс
+обслужили: A: 800 · B: 800
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 800
+  :50008 (B) — записів 800
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/k3.sh: line 2: 42452 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+--- log balansuvalnyka:
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 42451 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 42453 Terminated: 15          python3 $D/balansuvalnyk.py --port 50000 --vuzly "$@" > /tmp/bal.log 2>&1
+ports free check done
+=== KROK3 z perevirkoiu, 8x200, taimaut 3, kill B na 2 s, proh=2
+[kill B na 2 s]
+
+клієнтів 8 · запитів 1600 · порт 50000
+успішних 1600 · помилок 0 · разом 1.82 с
+пропускна здатність:      879 запитів/с
+затримка: медіана 8.72 мс · 95-й відсоток 15.80 мс · максимум 21.93 мс
+обслужили: A: 800 · B: 800
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 800
+  :50008 (B) — записів 800
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/k3.sh: line 2: 42468 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+--- log balansuvalnyka:
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 42467 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 42469 Terminated: 15          python3 $D/balansuvalnyk.py --port 50000 --vuzly "$@" > /tmp/bal.log 2>&1
+ports free check done
+=== KROK3 bez perevirky, 8x200, taimaut 3, kill B na 2 s
+[kill B na 2 s]
+
+клієнтів 8 · запитів 1600 · порт 50000
+успішних 1600 · помилок 0 · разом 1.83 с
+пропускна здатність:      874 запитів/с
+затримка: медіана 9.23 мс · 95-й відсоток 16.01 мс · максимум 20.58 мс
+обслужили: A: 800 · B: 800
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 800
+  :50008 (B) — записів 800
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/k3.sh: line 14: 42523 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+--- log balansuvalnyka (kinets):
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 42522 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 42524 Terminated: 15          python3 $D/balansuvalnyk.py --port 50000 --vuzly "$@" > /tmp/bal.log 2>&1
+ports free check done
+=== STAR1 1x100, B vbyto zazdalehid, mode=''
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/k3.sh: line 16: 42586 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+
+клієнтів 1 · запитів 100 · порт 50000
+успішних 100 · помилок 0 · разом 0.24 с
+пропускна здатність:      423 запитів/с
+затримка: медіана 2.34 мс · 95-й відсоток 2.57 мс · максимум 3.83 мс
+обслужили: A: 100
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 100
+  :50008 — недоступний (ConnectionRefusedError)
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 42585 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 42587 Terminated: 15          python3 $D/balansuvalnyk.py --port 50000 --vuzly "$@" > /tmp/bal.log 2>&1
+ports free check done
+=== STAR1 1x100, B vbyto zazdalehid, mode='--bez-perevirky'
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/k3.sh: line 16: 42642 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+
+клієнтів 1 · запитів 100 · порт 50000
+успішних 50 · помилок 50 · разом 0.13 с
+пропускна здатність:      377 запитів/с
+затримка: медіана 2.34 мс · 95-й відсоток 2.67 мс · максимум 5.25 мс
+обслужили: A: 50
+помилки: ConnectionResetError ×50
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 50
+  :50008 — недоступний (ConnectionRefusedError)
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 42641 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 42643 Terminated: 15          python3 $D/balansuvalnyk.py --port 50000 --vuzly "$@" > /tmp/bal.log 2>&1
+ports free check done

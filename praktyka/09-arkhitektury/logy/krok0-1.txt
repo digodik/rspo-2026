@@ -1,0 +1,144 @@
+=== KROK1 klientiv=1 zapytiv=200 proh=1
+
+клієнтів 1 · запитів 200 · порт 50007
+успішних 200 · помилок 0 · разом 0.49 с
+пропускна здатність:      409 запитів/с
+затримка: медіана 2.20 мс · 95-й відсоток 3.79 мс · максимум 5.63 мс
+обслужили: A: 200
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 200
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 41706 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+ports free check done
+=== KROK1 klientiv=1 zapytiv=200 proh=2
+
+клієнтів 1 · запитів 200 · порт 50007
+успішних 200 · помилок 0 · разом 0.45 с
+пропускна здатність:      448 запитів/с
+затримка: медіана 2.20 мс · 95-й відсоток 2.46 мс · максимум 4.19 мс
+обслужили: A: 200
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 200
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 41721 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+ports free check done
+=== KROK1 klientiv=1 zapytiv=200 proh=3
+
+клієнтів 1 · запитів 200 · порт 50007
+успішних 200 · помилок 0 · разом 0.44 с
+пропускна здатність:      454 запитів/с
+затримка: медіана 2.16 мс · 95-й відсоток 2.43 мс · максимум 4.12 мс
+обслужили: A: 200
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 200
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 41729 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+ports free check done
+=== KROK1 klientiv=2 zapytiv=50 proh=1
+
+клієнтів 2 · запитів 100 · порт 50007
+успішних 100 · помилок 0 · разом 0.21 с
+пропускна здатність:      466 запитів/с
+затримка: медіана 4.20 мс · 95-й відсоток 4.74 мс · максимум 6.91 мс
+обслужили: A: 100
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 100
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 41740 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+ports free check done
+=== KROK1 klientiv=2 zapytiv=50 proh=2
+
+клієнтів 2 · запитів 100 · порт 50007
+успішних 100 · помилок 0 · разом 0.21 с
+пропускна здатність:      474 запитів/с
+затримка: медіана 4.12 мс · 95-й відсоток 4.74 мс · максимум 6.63 мс
+обслужили: A: 100
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 100
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 41752 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+ports free check done
+=== KROK1 klientiv=2 zapytiv=50 proh=3
+
+клієнтів 2 · запитів 100 · порт 50007
+успішних 100 · помилок 0 · разом 0.21 с
+пропускна здатність:      465 запитів/с
+затримка: медіана 4.17 мс · 95-й відсоток 4.95 мс · максимум 6.90 мс
+обслужили: A: 100
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 100
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 41760 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+ports free check done
+=== KROK1 klientiv=4 zapytiv=50 proh=1
+
+клієнтів 4 · запитів 200 · порт 50007
+успішних 200 · помилок 0 · разом 0.43 с
+пропускна здатність:      463 запитів/с
+затримка: медіана 8.38 мс · 95-й відсоток 10.62 мс · максимум 14.93 мс
+обслужили: A: 200
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 200
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 41768 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+ports free check done
+=== KROK1 klientiv=4 zapytiv=50 proh=2
+
+клієнтів 4 · запитів 200 · порт 50007
+успішних 200 · помилок 0 · разом 0.42 с
+пропускна здатність:      473 запитів/с
+затримка: медіана 8.33 мс · 95-й відсоток 9.52 мс · максимум 12.55 мс
+обслужили: A: 200
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 200
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 41780 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+ports free check done
+=== KROK1 klientiv=4 zapytiv=50 proh=3
+
+клієнтів 4 · запитів 200 · порт 50007
+успішних 200 · помилок 0 · разом 0.41 с
+пропускна здатність:      485 запитів/с
+затримка: медіана 8.11 мс · 95-й відсоток 9.25 мс · максимум 15.96 мс
+обслужили: A: 200
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 200
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 41792 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+ports free check done
+=== KROK1 klientiv=8 zapytiv=50 proh=1
+
+клієнтів 8 · запитів 400 · порт 50007
+успішних 400 · помилок 0 · разом 0.82 с
+пропускна здатність:      490 запитів/с
+затримка: медіана 16.13 мс · 95-й відсоток 18.27 мс · максимум 24.37 мс
+обслужили: A: 400
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 400
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 41804 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+ports free check done
+=== KROK1 klientiv=8 zapytiv=50 proh=2
+
+клієнтів 8 · запитів 400 · порт 50007
+успішних 400 · помилок 0 · разом 0.84 с
+пропускна здатність:      475 запитів/с
+затримка: медіана 16.65 мс · 95-й відсоток 18.79 мс · максимум 21.94 мс
+обслужили: A: 400
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 400
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 41812 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+ports free check done
+=== KROK1 klientiv=8 zapytiv=50 proh=3
+
+клієнтів 8 · запитів 400 · порт 50007
+успішних 400 · помилок 0 · разом 0.82 с
+пропускна здатність:      487 запитів/с
+затримка: медіана 16.28 мс · 95-й відсоток 18.19 мс · максимум 23.03 мс
+обслужили: A: 400
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 400
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 9: 41832 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+ports free check done

@@ -1,0 +1,97 @@
+=== KROK3 8x600, taimaut 3, kill B na 2 s, mode=''
+[kill B na 2 s]
+k3b.sh: line 6: 43070 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+
+клієнтів 8 · запитів 4800 · порт 50000
+успішних 4338 · помилок 462 · разом 7.52 с
+пропускна здатність:      577 запитів/с
+затримка: медіана 16.43 мс · 95-й відсоток 17.45 мс · максимум 25.47 мс
+обслужили: A: 3488 · B: 850
+помилки: ConnectionError ×2 · ConnectionResetError ×460
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 3488
+  :50008 — недоступний (ConnectionRefusedError)
+--- log balansuvalnyka:
+ 460 [балансувальник] вузол :50008 не приймає з'єднання
+   5 [балансувальник] :50007 живий з'єднань 0 відмов 0 | :50008 живий з'єднань 0 відмов 0
+   1 [балансувальник] клієнти → :50000 → вузли :50007, :50008
+   1 [балансувальник] вузол :50008 — НЕ ВІДПОВІДАЄ, виключаю
+   1 [балансувальник] :50007 живий з'єднань 2043 відмов 0 | :50008 МЕРТВИЙ з'єднань 852 відмов 460
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43069 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43071 Terminated: 15          python3 $D/balansuvalnyk.py --port 50000 --vuzly "$@" > /tmp/bal.log 2>&1
+ports free check done
+=== KROK3 8x600, taimaut 3, kill B na 2 s, mode=''
+[kill B na 2 s]
+k3b.sh: line 6: 43125 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+
+клієнтів 8 · запитів 4800 · порт 50000
+успішних 4365 · помилок 435 · разом 7.49 с
+пропускна здатність:      583 запитів/с
+затримка: медіана 16.36 мс · 95-й відсоток 17.25 мс · максимум 27.17 мс
+обслужили: A: 3506 · B: 859
+помилки: ConnectionError ×6 · ConnectionResetError ×429
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 3506
+  :50008 — недоступний (ConnectionRefusedError)
+--- log balansuvalnyka:
+ 429 [балансувальник] вузол :50008 не приймає з'єднання
+   5 [балансувальник] :50007 живий з'єднань 0 відмов 0 | :50008 живий з'єднань 0 відмов 0
+   1 [балансувальник] клієнти → :50000 → вузли :50007, :50008
+   1 [балансувальник] вузол :50008 — НЕ ВІДПОВІДАЄ, виключаю
+   1 [балансувальник] :50007 живий з'єднань 592 відмов 0 | :50008 живий з'єднань 592 відмов 0
+   1 [балансувальник] :50007 живий з'єднань 2960 відмов 0 | :50008 МЕРТВИЙ з'єднань 865 відмов 429
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43124 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43126 Terminated: 15          python3 $D/balansuvalnyk.py --port 50000 --vuzly "$@" > /tmp/bal.log 2>&1
+ports free check done
+=== KROK3 8x600, taimaut 3, kill B na 2 s, mode=''
+[kill B na 2 s]
+k3b.sh: line 6: 43181 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+
+клієнтів 8 · запитів 4800 · порт 50000
+успішних 4345 · помилок 455 · разом 7.72 с
+пропускна здатність:      563 запитів/с
+затримка: медіана 16.67 мс · 95-й відсоток 17.94 мс · максимум 29.32 мс
+обслужили: A: 3520 · B: 825
+помилки: ConnectionError ×7 · ConnectionResetError ×448
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 3520
+  :50008 — недоступний (ConnectionRefusedError)
+--- log balansuvalnyka:
+ 444 [балансувальник] вузол :50008 не приймає з'єднання
+   5 [балансувальник] :50007 живий з'єднань 0 відмов 0 | :50008 живий з'єднань 0 відмов 0
+   2 [балансувальник] вузол :50008 не приймає з'єднання[балансувальник] вузол :50008 не приймає з'єднання
+   2 
+   1 [балансувальник] клієнти → :50000 → вузли :50007, :50008
+   1 [балансувальник] вузол :50008 — НЕ ВІДПОВІДАЄ, виключаю
+   1 [балансувальник] :50007 живий з'єднань 575 відмов 0 | :50008 живий з'єднань 575 відмов 0
+   1 [балансувальник] :50007 живий з'єднань 2887 відмов 0 | :50008 МЕРТВИЙ з'єднань 832 відмов 448
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43180 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43182 Terminated: 15          python3 $D/balansuvalnyk.py --port 50000 --vuzly "$@" > /tmp/bal.log 2>&1
+ports free check done
+=== KROK3 8x600, taimaut 3, kill B na 2 s, mode='--bez-perevirky'
+[kill B na 2 s]
+k3b.sh: line 6: 43248 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+
+клієнтів 8 · запитів 4800 · порт 50000
+успішних 3244 · помилок 1556 · разом 5.32 с
+пропускна здатність:      610 запитів/с
+затримка: медіана 11.56 мс · 95-й відсоток 17.40 мс · максимум 25.54 мс
+обслужили: A: 2400 · B: 844
+помилки: ConnectionError ×5 · ConnectionResetError ×1551
+
+стан у кожного вузла окремо:
+  :50007 (A) — записів 2400
+  :50008 — недоступний (ConnectionRefusedError)
+--- log balansuvalnyka:
+1549 [балансувальник] вузол :50008 не приймає з'єднання
+   5 [балансувальник] :50007 живий з'єднань 0 відмов 0 | :50008 живий з'єднань 0 відмов 0
+   1 [балансувальник] клієнти → :50000 → вузли :50007, :50008 · без перевірки живості
+   1 [балансувальник] вузол :50008 не приймає з'єднання[балансувальник] вузол :50008 не приймає з'єднання
+   1 [балансувальник] :50007 живий з'єднань 608 відмов 0 | :50008 живий з'єднань 607 відмов 0
+   1 
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43247 Terminated: 15          python3 $D/sluzhba.py --port $2 --imya $1 --robota-cpu 10000 > /tmp/sl_$1.log 2>&1
+/private/tmp/claude-501/-Users-diga-codic/2e6e9b16-051e-472d-a6a8-5a61b1f292f7/scratchpad/lib.sh: line 10: 43249 Terminated: 15          python3 $D/balansuvalnyk.py --port 50000 --vuzly "$@" > /tmp/bal.log 2>&1
+ports free check done
