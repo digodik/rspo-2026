@@ -1,0 +1,46 @@
+### perevirka_ramky.py (наївна otrymaty)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/threading.py", line 973, in _bootstrap_inner
+  ❌ велике повідомлення ~240 КБ
+      JSONDecodeError: Expecting value: line 1 column 8189 (char 8188)
+      підказка: recv повертає стільки, скільки прийшло, а не скільки треба: читайте в циклі, доки не наберете довжину
+  ❌ два повідомлення одним шматком
+      JSONDecodeError: Extra data: line 1 column 27 (char 26)
+      підказка: TCP — потік байтів: прочитали зайве — воно належить наступному повідомленню; читайте рівно довжину
+  ❌ повідомлення приходить по 7 байтів
+      JSONDecodeError: Unterminated string starting at: line 1 column 2 (char 1)
+      підказка: навіть 4 байти довжини можуть прийти частинами
+  ❌ з'єднання обірвалось посеред повідомлення
+      JSONDecodeError: Unterminated string starting at: line 1 column 2 (char 1)
+      підказка: recv повернув b'' — це кінець з'єднання; підніміть ConnectionError, а не повертайте сміття
+
+пройдено 1 з 5
+### koordynator --shmatok 10 (наївна)
+    v = zapyt(sock, {"dia": "vzyaty", "cherga": "rezultaty", "chekaty": 1})
+  File "/Users/diga/rspo-2026/praktyka/10-komunikatsiya/ramka.py", line 54, in zapyt
+    return otrymaty(sock)
+  File "/Users/diga/rspo-2026/praktyka/10-komunikatsiya/ramka.py", line 40, in otrymaty
+    return json.loads(dani[4:].decode())
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 32661 (char 32660)
+
+### koordynator --shmatok 50 (наївна)
+  File "/Users/diga/rspo-2026/praktyka/10-komunikatsiya/koordynator.py", line 114, in cherez_broker
+    zibraty(sock, args, zapusk, ryadky, stat)
+  File "/Users/diga/rspo-2026/praktyka/10-komunikatsiya/koordynator.py", line 61, in zibraty
+    v = zapyt(sock, {"dia": "vzyaty", "cherga": "rezultaty", "chekaty": 1})
+  File "/Users/diga/rspo-2026/praktyka/10-komunikatsiya/ramka.py", line 54, in zapyt
+    return otrymaty(sock)
+  File "/Users/diga/rspo-2026/praktyka/10-komunikatsiya/ramka.py", line 40, in otrymaty
+    return json.loads(dani[4:].decode())
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 65533 (char 65532)
