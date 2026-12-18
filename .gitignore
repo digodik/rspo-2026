@@ -10,3 +10,6 @@ venv/
 .vscode/
 .idea/
 .DS_Store
+
+# журнали запускача, вони перезаписуються при кожному up
+6-vuzly/zhurnaly/
