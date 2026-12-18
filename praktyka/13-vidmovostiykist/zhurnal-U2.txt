@@ -1,0 +1,10 @@
+{"tx": "T-48e8", "podiya": "gotovyi", "delta": 150, "chas": 1797634492.689773}
+{"tx": "T-48e8", "podiya": "zafiksovano", "delta": 150, "chas": 1797634492.6909811}
+{"tx": "T-70a5", "podiya": "gotovyi", "delta": 3750, "chas": 1797634496.913216}
+{"tx": "T-70a5", "podiya": "skasovano", "delta": 3750, "chas": 1797634496.914031}
+{"tx": "T-cc6b", "podiya": "gotovyi", "delta": 150, "chas": 1797634496.991841}
+{"tx": "T-cc6b", "podiya": "skasovano", "delta": 150, "chas": 1797634568.180688}
+{"tx": "T-b86c", "podiya": "gotovyi", "delta": 150, "chas": 1797634573.789751}
+{"tx": "T-b86c", "podiya": "zafiksovano", "delta": 150, "chas": 1797634593.934247}
+{"tx": "T-207d", "podiya": "gotovyi", "delta": 150, "chas": 1797634599.7394838}
+{"tx": "T-207d", "podiya": "skasovano", "delta": 150, "chas": 1797634605.0133681}

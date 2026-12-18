@@ -1,0 +1,15 @@
+{"tx": "T-48e8", "podiya": "pochatok", "delty": {"U1": -200, "U2": 150, "U3": 50}}
+{"tx": "T-48e8", "podiya": "rishennia", "rishennia": "zafiksovano"}
+{"tx": "T-48e8", "podiya": "kinets"}
+{"tx": "T-70a5", "podiya": "pochatok", "delty": {"U1": -5000, "U2": 3750, "U3": 1250}}
+{"tx": "T-70a5", "podiya": "rishennia", "rishennia": "skasovano"}
+{"tx": "T-70a5", "podiya": "kinets"}
+{"tx": "T-cc6b", "podiya": "pochatok", "delty": {"U1": -200, "U2": 150, "U3": 50}}
+{"tx": "T-cc6b", "podiya": "rishennia", "rishennia": "skasovano"}
+{"tx": "T-cc6b", "podiya": "kinets"}
+{"tx": "T-b86c", "podiya": "pochatok", "delty": {"U1": -200, "U2": 150, "U3": 50}}
+{"tx": "T-b86c", "podiya": "rishennia", "rishennia": "zafiksovano"}
+{"tx": "T-b86c", "podiya": "kinets"}
+{"tx": "T-207d", "podiya": "pochatok", "delty": {"U1": -200, "U2": 150, "U3": 50}}
+{"tx": "T-207d", "podiya": "rishennia", "rishennia": "skasovano"}
+{"tx": "T-207d", "podiya": "kinets"}
